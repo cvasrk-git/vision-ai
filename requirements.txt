@@ -40,6 +40,7 @@ pydantic-settings>=2.6.0
 pytest>=8.3.0
 pytest-asyncio>=0.24.0
 pytest-cov>=6.0.0
+pytest-html>=4.1.0
 
 # Utilities
 loguru>=0.7.0
